@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ポモドーロ法タイマーアプリ | 新庄 信吾 ポートフォリオ</title>
+  <meta name="description" content="ポモドーロ法タイマーアプリの制作の背景や工夫した点の紹介です。">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="ポモドーロ法タイマーアプリ | 新庄 信吾 ポートフォリオ">
+  <meta property="og:description" content="ポモドーロ法タイマーアプリの制作の背景や工夫した点の紹介です。">
+  <meta property="og:url" content="https://shingo-shinjo.github.io/Portfolio/works/timer.html">
+  <meta property="og:image" content="https://shingo-shinjo.github.io/Portfolio/assets/images/ogp.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container nav-container">
+      <a href="../index.html" class="logo">S.Shinjo</a>
+      <nav class="nav-links">
+        <a href="../index.html#home" class="nav-link">Profile</a>
+        <a href="../index.html#skills" class="nav-link">Skills</a>
+        <a href="../index.html#projects" class="nav-link">Projects</a>
+        <a href="../index.html#creative" class="nav-link">Creative &amp; Community</a>
+        <a href="../index.html#about" class="nav-link">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <h1 class="section-title">ポモドーロ法タイマーアプリ</h1>
+
+      <div class="detail-images">
+        <img src="../assets/images/timer.png" alt="ポモドーロ法タイマーアプリの画面">
+      </div>
+
+      <div class="item-links">
+        <a href="https://github.com/Shingo-Shinjo/timer" target="_blank" class="item-link"><i class="fa-brands fa-github"></i> GitHubリポジトリ</a>
+      </div>
+
+      <div class="detail-body">
+        <h2>作った理由・課題</h2>
+        <p>創作サークルや身の回りの創作者の間でポモドーロタイマーが俄に流行りだしていた時期に、課金してポモドーロタイマーを使うか否かの論議があったことを受け、自作の無料ポモドーロタイマーを配布しようと着手した。</p>
+        <p>タイマーなので基本的なロジックは非常に簡単だったが、PC版・スマホ版のアプリとして実装する際に多少工夫を要することになった。</p>
+
+        <h2>工夫した点</h2>
+        <p>スクリーンショットやデバイス内画像にアクセスする仕組みがPC版（exe）とスマホ版（apk）で異なったため、結局はそれぞれの版で仕様を変えて作り直すことになった。</p>
+        <p>創作者用のツールとして周囲の人に意見をもらい、背景に自作絵を設定できたり、作業開始時と終了時のスクリーンショットを用いて進捗が自覚的に把握できるなど、モチベーションアップのための仕組みを盛り込んでいる。</p>
+
+        <h2>得られた技術</h2>
+        <ul class="detail-list">
+          <li>Gitでの進捗管理</li>
+          <li>Electronフレームワークの扱い</li>
+        </ul>
+      </div>
+
+      <a href="../index.html#projects" class="back-btn"><i class="fa-solid fa-arrow-left"></i> ポートフォリオに戻る</a>
+    </div>
+  </section>
+
+</body>
+</html>

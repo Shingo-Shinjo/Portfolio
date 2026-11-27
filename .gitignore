@@ -1,0 +1,8 @@
+# 下書き・元画像・バックアップ（公開しない）
+内容.txt
+backup/
+画像/
+
+# OS のゴミ
+desktop.ini
+Thumbs.db

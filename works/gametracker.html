@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ソシャゲ更新確認アプリ | 新庄 信吾 ポートフォリオ</title>
+  <meta name="description" content="ソシャゲ更新確認アプリの制作の背景や工夫した点の紹介です。">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="ソシャゲ更新確認アプリ | 新庄 信吾 ポートフォリオ">
+  <meta property="og:description" content="ソシャゲ更新確認アプリの制作の背景や工夫した点の紹介です。">
+  <meta property="og:url" content="https://shingo-shinjo.github.io/Portfolio/works/gametracker.html">
+  <meta property="og:image" content="https://shingo-shinjo.github.io/Portfolio/assets/images/ogp.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container nav-container">
+      <a href="../index.html" class="logo">S.Shinjo</a>
+      <nav class="nav-links">
+        <a href="../index.html#home" class="nav-link">Profile</a>
+        <a href="../index.html#skills" class="nav-link">Skills</a>
+        <a href="../index.html#projects" class="nav-link">Projects</a>
+        <a href="../index.html#creative" class="nav-link">Creative &amp; Community</a>
+        <a href="../index.html#about" class="nav-link">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <h1 class="section-title">ソシャゲ更新確認アプリ</h1>
+
+      <div class="detail-images">
+        <img src="../assets/images/soshage.png" alt="ソシャゲ更新確認アプリの画面">
+      </div>
+
+      <div class="item-links">
+        <a href="https://xin-xine.github.io/social-game-checker/" target="_blank" class="item-link"><i class="fa-solid fa-arrow-up-right-from-square"></i> 公開ページ</a>
+        <a href="https://github.com/Shingo-Shinjo/gametracker" target="_blank" class="item-link"><i class="fa-brands fa-github"></i> GitHubリポジトリ</a>
+      </div>
+
+      <div class="detail-body">
+        <h2>作った理由・課題</h2>
+        <p>ゲームを複数掛け持ちするにあたって、更新日を忘れてしまうことが多かったが、世の中にそれをAIで管理する類のサイトがなく、自分の需要を満たすため・なぜないのかを知るために制作した。</p>
+
+        <h2>工夫した点</h2>
+        <p>JSONを用いてサイトに表示する要素を管理することで、サービスを広めて「○○のゲームを追加して欲しい」といったリクエストがあった場合にも簡単に対応できるようにした。</p>
+        <p>表示するゲームも会社でソートするなど、ゲーマー目線の利便性を考えて開発した。</p>
+        <p>また他人にも利用価値のあるサイトを作ったため、最後まで作りきろうと思い検索に載るように設定し広告も付けたが、下記の事情で成果は芳しくなかった。</p>
+        <p>AIの「学習内容から判断するため最新の情報を取得することが苦手である」という特性と、近年のサイト構造の複雑化によって「Pythonを用いて権利的にセーフな範囲でゲームの更新情報をスクレイピングすることが困難」という状況が解決できず、妥協として手元のAIに定期タスクとして更新情報を集めJSONファイルに格納しpushするというスマートでない手段で代替することになった。</p>
+        <p>定期タスクの実行にトークンを消費し、利用者も期待ほど集まらなかったため現在は自動更新を打ち切っている。</p>
+
+        <h2>得られた技術</h2>
+        <ul class="detail-list">
+          <li>LLMの特性に対する理解</li>
+          <li>JSONファイルを用いたプログラミング</li>
+          <li>JavaScriptの知識</li>
+          <li>サイト公開と運営の知識</li>
+        </ul>
+      </div>
+
+      <a href="../index.html#projects" class="back-btn"><i class="fa-solid fa-arrow-left"></i> ポートフォリオに戻る</a>
+    </div>
+  </section>
+
+</body>
+</html>
